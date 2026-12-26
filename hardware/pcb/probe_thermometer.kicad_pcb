@@ -9864,17 +9864,6 @@
 			)
 		)
 	)
-	(gr_text "+"
-		(at 128.725 48.5 0)
-		(layer "F.SilkS")
-		(uuid "1388a3e1-e16d-4936-a83b-a4b43816ccb6")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-		)
-	)
 	(gr_text "-"
 		(at 130.225 15.599999 0)
 		(layer "F.SilkS")
