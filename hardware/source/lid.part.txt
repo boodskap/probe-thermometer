@@ -1,0 +1,38 @@
+partdown 3
+part "Lid" {
+  use case = part("case.part")
+  material "PETG"
+  color "#ece9e1"
+  made by print(walls: 4, infill: 30)
+  or made by print(walls: 4, infill: 30), material "ASA"
+  let room = case.room
+  let width = room + 2.6 mm
+  // Covers the electronics bay, level with the pack's face
+  sketch plan on xy(21.6 mm) { outline = rect(82.8 mm, width, center: [0, 40.6 mm + width / 2]) }
+  plate = extrude(plan, 2 mm)
+  far_corners = fillet(edges(plate.back, plate.left + plate.right), 5 mm)
+  soft = chamfer(edges(plate.top, plate.sides + far_corners), 0.6 mm)
+  screws = hole(plate.top, at: [[-36.2 mm, 44.4 mm], [36.2 mm, 44.4 mm], [-36.2 mm, 38 mm + room], [36.2 mm, 38 mm + room]], d: 2.8 mm, countersink_d: 5 mm)
+  // Slots that let the buzzer be heard, wherever it sits on its board
+  sketch sound_plan on plate.top { slots = repeat(rect(2 mm, 10 mm, corner: 0.9 mm), at: [[-24.8 mm, 51.5 mm], [-18.8 mm, 51.5 mm], [-12.8 mm, 51.5 mm], [-6.8 mm, 51.5 mm], [-0.8 mm, 51.5 mm]]) }
+  sound_slots = cut(sound_plan)
+  // Where the probe goes in
+  sketch name_plan on plate.top { word = text("PROBE", height: 4 mm, font: bold, at: [case.cable_x, 34 mm + room], align: center) }
+  name = cut(name_plan, depth: 0.6 mm)
+  // A thermometer, so that nobody takes this unit for another sensor of the family
+  sketch sign_plan on plate.top {
+    tube = slot(from: [21 mm, 74 mm], to: [21 mm, 88 mm], width: 6 mm) - slot(from: [21 mm, 74 mm], to: [21 mm, 88 mm], width: 3.6 mm)
+    bulb = circle(d: 9.6 mm, center: [21 mm, 72 mm])
+    stem = rect(1.4 mm, 8 mm, center: [21 mm, 79 mm])
+    mark_1 = rect(4 mm, 1.2 mm, center: [27.5 mm, 80 mm])
+    mark_2 = rect(4 mm, 1.2 mm, center: [27.5 mm, 84 mm])
+    mark_3 = rect(4 mm, 1.2 mm, center: [27.5 mm, 88 mm])
+  }
+  sign = cut(sign_plan, depth: 0.4 mm)
+  // Room over the radio's pin tips, when it sits on the circuit board
+  sketch relief_plan on xy(22.4 mm) { relief = rect(21 mm, 24 mm, center: [20 mm, 57.5 mm], corner: 1 mm) }
+  relief = cut(relief_plan, depth: 2 mm)
+  frame home = place(origin: [0, 0, 0], z: [0, 0, 1])
+  // why: face down, so that the hollow for the radio needs no supports
+  frame print_bed = place(plate.top, at: [0, 50 mm])
+}

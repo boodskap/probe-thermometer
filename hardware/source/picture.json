@@ -1,0 +1,377 @@
+{
+ "model": "model.json",
+ "out": "out",
+ "looks": {
+  "pack": "blue",
+  "cover": "blue",
+  "cell": "lipo",
+  "charger": "board",
+  "xiao": "dark",
+  "lora": "black",
+  "buzzer": "black",
+  "pcb": "pcb",
+  "plugs": "cream",
+  "converter": "chip",
+  "terminal": "green",
+  "cable_bar": "teal",
+  "probe": "steel"
+ },
+ "cutaway": {
+  "hide": [
+   "probe"
+  ],
+  "turn": {
+   "z": -90,
+   "x": 90
+  },
+  "cut": [
+   "case",
+   "lid",
+   "pack",
+   "cover"
+  ],
+  "plane": {
+   "axis": "z",
+   "at": 14.5,
+   "remove": "+"
+  },
+  "view": [
+   -0.2,
+   -1,
+   0.34
+  ],
+  "scene": [
+   {
+    "name": "wall",
+    "box": [
+     240,
+     400,
+     8
+    ],
+    "at": [
+     -5,
+     152,
+     -4
+    ],
+    "look": "wall"
+   },
+   {
+    "name": "oven_back",
+    "box": [
+     170,
+     140,
+     6
+    ],
+    "at": [
+     -5,
+     275,
+     3
+    ],
+    "look": "dark"
+   },
+   {
+    "name": "oven_side",
+    "box": [
+     170,
+     14,
+     110
+    ],
+    "at": [
+     -5,
+     212,
+     61
+    ],
+    "look": "grey"
+   },
+   {
+    "name": "oven_far",
+    "box": [
+     170,
+     14,
+     110
+    ],
+    "at": [
+     -5,
+     338,
+     61
+    ],
+    "look": "grey"
+   },
+   {
+    "name": "oven_top",
+    "box": [
+     14,
+     112,
+     110
+    ],
+    "at": [
+     -83,
+     275,
+     61
+    ],
+    "look": "grey"
+   },
+   {
+    "name": "oven_floor",
+    "box": [
+     14,
+     112,
+     110
+    ],
+    "at": [
+     73,
+     275,
+     61
+    ],
+    "look": "grey"
+   },
+   {
+    "name": "heater",
+    "cylinder": [
+     4,
+     108
+    ],
+    "axis": "y",
+    "at": [
+     54,
+     275,
+     56
+    ],
+    "look": "orange"
+   },
+   {
+    "name": "shelf",
+    "box": [
+     4,
+     112,
+     90
+    ],
+    "at": [
+     28,
+     275,
+     57
+    ],
+    "look": "steel"
+   },
+   {
+    "name": "cable_a",
+    "cylinder": [
+     2.1,
+     44
+    ],
+    "axis": "y",
+    "at": [
+     -5,
+     117,
+     8
+    ],
+    "look": "black"
+   },
+   {
+    "name": "cable_b",
+    "cylinder": [
+     2.1,
+     54
+    ],
+    "axis": "z",
+    "at": [
+     -5,
+     139,
+     34
+    ],
+    "look": "black"
+   },
+   {
+    "name": "cable_c",
+    "cylinder": [
+     2.1,
+     30
+    ],
+    "axis": "y",
+    "at": [
+     -5,
+     154,
+     60
+    ],
+    "look": "black"
+   },
+   {
+    "name": "sleeve",
+    "cylinder": [
+     4,
+     22
+    ],
+    "axis": "y",
+    "at": [
+     -5,
+     180,
+     60
+    ],
+    "look": "metal"
+   },
+   {
+    "name": "sheath",
+    "cylinder": [
+     3,
+     100
+    ],
+    "axis": "y",
+    "at": [
+     -5,
+     240,
+     60
+    ],
+    "look": "steel"
+   }
+  ],
+  "labels": {
+   "cell": [
+    "LiPo battery pack",
+    "snaps out to charge",
+    "l"
+   ],
+   "xiao": [
+    "XIAO controller",
+    "measures every minute",
+    "l"
+   ],
+   "lora": [
+    "LoRa radio",
+    "sends the readings",
+    "l"
+   ],
+   "converter": [
+    "Probe converter",
+    "notices a broken probe",
+    "l"
+   ],
+   "buzzer": [
+    "Buzzer",
+    "beeps by itself",
+    "l"
+   ],
+   "cable_bar": [
+    "Cable bar",
+    "takes any pull on the cable",
+    "l"
+   ],
+   "cable_a": [
+    "Probe cable",
+    "1 m or more, drawn short",
+    "r"
+   ],
+   "sheath": [
+    "Probe",
+    "its tip sits in the heat",
+    "r"
+   ],
+   "oven_top": [
+    "Oven, kiln or freezer",
+    "drawn small, front left off",
+    "r"
+   ]
+  }
+ },
+ "exploded": {
+  "rows": [
+   "lid",
+   "pack",
+   [
+    "charger",
+    "cell"
+   ],
+   "cover",
+   [
+    "cable_bar"
+   ],
+   [
+    "terminal",
+    "converter",
+    "buzzer",
+    "xiao",
+    "lora",
+    "plugs"
+   ],
+   "pcb",
+   "case",
+   "probe"
+  ],
+  "shift": {
+   "probe": [
+    -60,
+    -75,
+    0
+   ],
+   "terminal": [
+    0,
+    4,
+    0
+   ]
+  },
+  "labels": {
+   "lid": [
+    "Lid",
+    "printed"
+   ],
+   "pack": [
+    "Pack shell",
+    "printed, snaps out"
+   ],
+   "cell": [
+    "LiPo battery",
+    "103450, 1800 mAh",
+    "r"
+   ],
+   "charger": [
+    "Charger board",
+    "TP4056, USB-C"
+   ],
+   "cover": [
+    "Pack cover",
+    "printed, holds the contacts"
+   ],
+   "cable_bar": [
+    "Cable bar",
+    "printed, grips the cable"
+   ],
+   "terminal": [
+    "Probe terminal",
+    "2 poles, or 3 for a PT100"
+   ],
+   "converter": [
+    "Converter",
+    "MAX31856 or MAX31865"
+   ],
+   "buzzer": [
+    "Buzzer",
+    "3 V, active",
+    "l"
+   ],
+   "xiao": [
+    "XIAO nRF52840",
+    "from the radio kit",
+    "r"
+   ],
+   "lora": [
+    "LoRa board",
+    "Wio-SX1262, 865 MHz"
+   ],
+   "plugs": [
+    "Battery plug",
+    "JST PH"
+   ],
+   "pcb": [
+    "Circuit board",
+    "59 x 48 mm"
+   ],
+   "case": [
+    "Case",
+    "printed, four wall screws"
+   ],
+   "probe": [
+    "Probe",
+    "type K or PT100, with cable"
+   ]
+  }
+ }
+}

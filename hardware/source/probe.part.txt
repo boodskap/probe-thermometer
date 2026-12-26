@@ -1,0 +1,18 @@
+partdown 3
+part "Probe" {
+  bought
+  designation "Type K thermocouple, steel sheath 6 mm, insulated junction, or a 3-wire PT100, with cable"
+  mass 45 g
+  color "#b9bec4"
+  // rough: from sellers' usual sizes; the cable is left out
+  param d = 6 mm in 1.5..10 mm "Sheath diameter"
+  param long = 100 mm in 50..300 mm "Sheath length"
+  sketch sheath_plan on xz { sheath = circle(d: d, center: [0, 0]) }
+  sheath = extrude(sheath_plan, long)
+  tip = fillet(edges(sheath.front, sheath.sides), d / 2 - 0.2 mm)
+  // Crimped sleeve where the cable begins
+  sketch sleeve_plan on xz { sleeve = circle(d: d + 2 mm) }
+  sleeve = extrude(sleeve_plan, 22 mm, down: true)
+  collar = chamfer(edges(sleeve.sides, convex), 0.8 mm)
+  frame middle = place(origin: [0, 0, 0], z: [0, 0, 1])
+}

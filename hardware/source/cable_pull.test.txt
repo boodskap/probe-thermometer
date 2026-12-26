@@ -1,0 +1,68 @@
+{
+ "title": "60 N cable pull",
+ "format": "5.159",
+ "target": 2,
+ "maxDeflection": "2 mm",
+ "body": "case",
+ "inputs": [
+  "case.room",
+  "case.cable_d"
+ ],
+ "partMaterial": "PETG",
+ "madeFor": {
+  "loads": "source=dz2t0gq2166136261;axis=z;parts=3iv3f,1,1 3pyn6,1,1 4w1e5,1,1 6q8um,1,1 6rznd,1,1 a5uiv,1,1 bo0cc,1,0 bpv4o,1,1 fgkxd,1,1 m90os,1,1 n3jws,1,1 nk2mj,1,1 rvjac,1,1 yxkth,1,1;3iv3f:contact=-41.4,42.8,-39,39 -2,103.2,0.4,38.8 0,23.6,8,12.6;3pyn6:contact=-41.4,42.8,-20.2,-8.2 -2,103.2,45.5,57.5 0,23.6,7.3,16.8;4w1e5:contact=-41.4,42.8,-41.4,41.4 -2,103.2,40.6,103.2 0,23.6,21.6,23.6;6q8um:contact=-41.4,42.8,-17.5,-12.5 -2,103.2,71.3,77.7 0,23.6,7.3,8.5;6rznd:contact=-41.4,42.8,-7.5,10.3 -2,103.2,46.5,68.8 0,23.6,7.3,14.2;a5uiv:contact=-41.4,42.8,-18,8 -2,103.2,94.5,100.5 0,23.6,8.1,12.6;bpv4o:contact=-41.4,42.8,-17.4,32.6 -2,103.2,2.6,36.6 0,23.6,10.2,20.2;fgkxd:contact=-41.4,42.8,-29.6,29.6 -2,103.2,41.7,89.7 0,23.6,5.7,7.3;m90os:contact=-41.4,42.8,-18.5,-11.4 -2,103.2,81.3,88.9 0,23.6,7.3,15.9;n3jws:contact=-41.4,42.8,11.1,28.9 -2,103.2,46,68 0,23.6,7.3,19.5;nk2mj:contact=-41.4,42.8,-41,41.2 -2,103.2,0.4,38.8 0,23.6,9.6,23.6;rvjac:contact=-41.4,42.8,-36.6,-19.4 -2,103.2,1.4,30.4 0,23.6,16,20.8;yxkth:contact=-41.4,42.8,-28.4,-22.5 -2,103.2,47.6,52.2 0,23.6,7.3,13.3;case.room @ case.room:mm1:60 @ case.room=60;case.cable_d @ case.cable_d:mm1:4.2 @ case.cable_d=4.2;a5uiv:layout=156,0,-5,97.5,10.3,84.2,105.2,23.6;#=vo2yss",
+  "touches": "0=0;1=0;2=0;3=0;4=0;5=0.99;5:a5uiv=0.99",
+  "strength": "formed=",
+  "answer": "source=dz2t0gq2166136261;axis=z;solid=3326982723;strength=3213087509;up=[0,0,1];asked=863330409;seconds=46"
+ },
+ "partBox": [
+  [-41.4,-2,0],
+  [42.8,103.2,23.6]
+ ],
+ "partUp": [0,0,1],
+ "down": [0,-1,0],
+ "loadDuration": 0,
+ "temperature": "40 °C",
+ "clamps": [
+  {
+   "name": "Screw 1",
+   "faces": [
+    "wall_screws hole [0,0,-1] from [-7.25,17.35,0] to [-2.75,21.85,4] 0t7z-m3x4-279-qhd0-@0jqb"
+   ]
+  },
+  {
+   "name": "Screw 2",
+   "faces": [
+    "wall_screws hole [0,0,-1] from [24.75,17.35,0] to [29.25,21.85,4] 0t7z-s0yb-279-zc4n-@ep7g"
+   ]
+  },
+  {
+   "name": "Screw 3",
+   "faces": [
+    "far_screws hole [0,0,-1] from [32.55,65.75,0] to [37.05,70.25,5.4] 0t7z-s0yb-314-71kz-@xs16"
+   ]
+  },
+  {
+   "name": "Screw 4",
+   "faces": [
+    "far_screws hole [0,0,-1] from [-37.05,65.75,0] to [-32.55,70.25,5.4] 0t7z-m3x4-314-hm5y-@mb29"
+   ]
+  },
+  {
+   "name": "House wall",
+   "faces": [
+    "end_pad flat [0,0,-1] from [-40.8,-1.4,0] to [42.8,102.6,0] 0t7z-lpm3-97-@rkz7"
+   ],
+   "rests": true
+  }
+ ],
+ "forces": [
+  {
+   "name": "Cable",
+   "faces": [
+    "cable_rest flat [0,0,1] from [-18,94.5,8] to [8,101.7,8] 0t7z-lpm3-76-@fm8e"
+   ],
+   "force": [0,"60 N",0]
+  }
+ ]
+}

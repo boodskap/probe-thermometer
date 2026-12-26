@@ -1,0 +1,14 @@
+{
+ "case": "../probe_thermometer.step",
+ "z": 5.7,
+ "ignore": [
+  "Battery plug",
+  "Buzzer",
+  "Circuit board",
+  "LoRa board",
+  "Probe",
+  "Probe converter",
+  "Probe terminal",
+  "XIAO nRF52840"
+ ]
+}

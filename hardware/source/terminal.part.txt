@@ -1,0 +1,15 @@
+partdown 3
+part "Probe terminal" {
+  bought
+  designation "Screw terminal, 3.5 mm, 2 poles (3 poles for a PT100)"
+  mass 2 g
+  color "#5fa86a"
+  // Simplified, in the case's own x, y and z. The exact board is in hardware/pcb of the repository.
+  sketch plan on xy(7.3 mm) { block = rect(7 mm, 7.6 mm, center: [-14.95 mm, 85.1 mm]) }
+  block = extrude(plan, 8.6 mm)
+  sketch screws_plan on block.top { screws = repeat(circle(d: 2.8 mm), at: [[-13.2 mm, 84.6 mm], [-16.7 mm, 84.6 mm]]) }
+  screws = cut(screws_plan, depth: 1.5 mm)
+  sketch mouths_plan on block.back { mouths = repeat(rect(2.4 mm, 2.6 mm), at: [[13.2 mm, 10.2 mm], [16.7 mm, 10.2 mm]]) }
+  mouths = cut(mouths_plan, depth: 4 mm)
+  frame home = place(origin: [0, 0, 0], z: [0, 0, 1])
+}
