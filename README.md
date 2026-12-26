@@ -8,6 +8,10 @@ A battery thermometer for very hot and very cold places that you can print and b
 
 The case is 84 × 105 × 24 mm. The probe's cable, which leaves at the far end, is not drawn.
 
+![Top and bottom of the circuit board](docs/images/pcb.png)
+
+![The board with the radio boards on it](docs/images/pcb_assembled.png)
+
 > [!IMPORTANT]
 > This is a first prototype. The program compiles and its logic is tested on a computer, but nothing has been printed, wired or run on real boards yet. Have someone qualified check the design and the wiring before you use it.
 
@@ -177,9 +181,7 @@ The radio board uses D1 to D5 and D8 to D10. The converter shares D8, D9 and D10
 
 ## Circuit board
 
-![Top and bottom of the circuit board](docs/images/pcb.png)
-
-![The board with the radio boards on it](docs/images/pcb_assembled.png)
+The pictures of the board are [at the top of this page](#probe-thermometer).
 
 The board replaces the wiring above. The radio boards are the same bought ones, and the program does not change. The pictures show the version for a thermocouple, and the radio boards in them are simplified.
 
