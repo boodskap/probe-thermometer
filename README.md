@@ -103,13 +103,15 @@ About **₹3,300 to ₹4,000** for one unit with its probe, before delivery, wir
 | 74HC125, 14-pin. Not a 74LS125, which needs 5 V | 40 (est.) |
 | SS8550 or another small PNP transistor, 3 × 100 kΩ, 4.7 kΩ, 100 nF, 1 µF ceramic | 20 (est.) |
 | Active buzzer board, 3.3 to 5 V ([Robocraze](https://robocraze.com/products/active-buzzer-module)) | 25 |
-| LiPo cell 103450, 3.7 V 1800 mAh, with protection board ([Probots](https://probots.co.in/3-7v-1800mah-lipo-battery-103450-open-ended.html)) | 339 |
+| LiPo cell 103450, 3.7 V 1800 mAh, with protection board, at most 50.5 mm long over everything ([Probots](https://probots.co.in/3-7v-1800mah-lipo-battery-103450-open-ended.html)) | 339 |
 | TP4056 charger board, USB-C, with protection: B+, B−, OUT+ and OUT− pads ([Robocraze](https://robocraze.com/products/tp4056-battery-charger-c-type-module-with-protection-1)). Or our own [board with a temperature sensor](https://github.com/boodskap/lora-receiver/tree/main/hardware/battery-pack-pcb), which stops charging when the cell is too hot or cold. Nobody has made or tested that one yet | 18 |
 | Magnetic spring contact pair, 2-pin ([Probots](https://probots.co.in/2p-magnetic-spring-loaded-pogo-pin-male-female-connector-socket-2-54-mm-pitch-dip.html)) | 149 |
 | M2.5 × 8 mm screws: 5 pan head (pack, cable bar), 4 countersunk (lid). 4 pan head wall screws, 4 mm thick, with plugs | 40 (est.) |
 | Four M2 × 5 mm screws, only with the circuit board | 10 (est.) |
 | About 90 g of PETG or ASA filament | 100 (est.) |
 | Wire, heat-shrink tube, foam and mounting tape, epoxy | 170 (est.) |
+
+> **The battery cell's length:** ask the shop for it or measure it before you buy several: many are 51 to 54 mm and do not fit. Never press, bend or fold a cell to make it fit. If yours is longer, take type 103048 (48 x 30 x 10 mm, about 1500 mAh) or 103040 (40 x 30 x 10 mm, 1200 mAh), also with a protection board. The battery then lasts about a sixth or a third less.
 
 Prices and stock change. The makers' own pages for the two converter chips could not be opened from here, so their figures in this file come from search results and published libraries. Check them against the data sheets before you build a product.
 
@@ -131,6 +133,8 @@ Use PETG or ASA and 0.2 mm layers. Do not use PLA, because the charger gets warm
 [`probe_thermometer_plate.3mf`](hardware/probe_thermometer_plate.3mf) holds the parts together with these settings, and [`probe_thermometer.step`](hardware/probe_thermometer.step) is for changing them in a CAD program.
 
 The case's settings matter. **In a computer simulation** at 40 °C, a case printed like this and held by all four wall screws carried a brief 60 N (6 kg) pull along the cable 2.8 times over, a 50 N tug on the cable away from the wall 2.1 times over, and a 20 N pull on the lid 7.7 times over. These are estimates and not physical tests. A poor print can break at about 33 N of such a tug.
+
+> **Downloaded the case before 27 December 2026?** Download and print `case.stl` again. In the older one, two screw heads of the battery pack's cover sat on a bar in the case, so the pack could not click in.
 
 **Print one battery pack first and try its latch,** because its release was calculated and not tried.
 
